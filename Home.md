@@ -14,8 +14,8 @@ iPuTTY
  * 한글 입출력
  * 32bit/64bit binary 배포
  * 버전 numbering
-  * 기본적으로 putty의 버전을 따라 갑니다. 예를 들어, ```putty-0.69``` 이면, ```iputty-0.69``` 로 release 됩니다.
-  * iputty의 기능 버그 수정이나, putty 자체의 버그이지만 iputty에서 먼저 수정하여 배포할 경우, ***minor version numbering*** 을 사용할 수 있습니다. 이 경우는 ```iputty-0.69.1``` 과 같이 putty의 버전 아래에 추가 됩니다.
+   * 기본적으로 putty의 버전을 따라 갑니다. 예를 들어, ```putty-0.69``` 이면, ```iputty-0.69``` 로 release 됩니다.
+   * iputty의 기능 버그 수정이나, putty 자체의 버그이지만 iputty에서 먼저 수정하여 배포할 경우, ***minor version numbering*** 을 사용할 수 있습니다. 이 경우는 ```iputty-0.69.1``` 과 같이 putty의 버전 아래에 추가 됩니다.
 
 ## iPuTTY 지원 사항
 
