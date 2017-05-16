@@ -1,0 +1,35 @@
+iPuTTY Hall of Frame
+===
+
+## 이전 Project site
+
+ * ***KLDP.net*** : http://kldp.net/iputty/
+ * ***Bitbuck.org*** : https://bitbucket.org/daybreaker/iputty
+
+## Original 개발자
+
+ * [Simon Tatham](https://en.wikipedia.org/wiki/Simon_Tatham)
+ * [***PuTTY*** 개발팀](https://www.chiark.greenend.org.uk/~sgtatham/putty/team.html)
+
+
+## Maintainer
+
+ * 장혜식(perky)
+   * Original ***iPuTTY*** 개발
+   * 2003 ~ 2008
+ * 김준기(daybreaker/achimnol) : 2008 ~ 2016
+   * dPuTTY 개발
+ * 김정균(oops) : 2017 ~
+   * iPuTTY + Cygterm 개발
+
+## Contributors
+
+누락된 분이 있으면, issue에 등록해 주세요. kldp.net 시절과 그 이전의 기록은 찾기가 힘이 듭니다. T.T
+
+ * ***박원규*** : windows 98 한글 IME 충돌 패치
+ * ***이상훈*** : 한글 IME 충돌 패치
+ * ***KLDP.net*** iPuTTY 개발자
+   * Arcy J. Kong
+   * 김창호
+   * Stania Hwang
+   * 윤홍기
