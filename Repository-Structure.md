@@ -52,23 +52,19 @@
 ## 3. cygterm branch
 
 ***Cygterm*** backend가 적용된 branch 입니다. ***Cygterm*** 과 관련된 개발만 이 branch에서 적용 됩니다.
-
-***iPuTTY*** 의 ```영문 UI``` 버전은 ***cygterm*** branch를 빌드한 것입니다.
-
 ***cygterm*** branch에서 작업을 하기 전, 반드시 ***dev*** branch의 변경 사항을 확인해야 합니다.
+  ```
+  [user@host iPuTTY]$ git merge master
+  ```
 
-  ```
-  [user@host iPuTTY]$ git merge dev
-  ```
+이 branch는 ***iPuTTY*** 의 ```영문 UI``` 버전을 release 하는데 사용 됩니다.
+
 
 ## 4. localization branch
 
 ***cygterm*** branch의 localization branch 입니다. 한글 번역 관련 개발만 이 branch에서 적용 됩니다.
-
-***iPuTTY*** 의 ```한글 UI``` 버전은 ***master*** branch를 빌드한 것입니다.
-
 ***master*** branch에서 작업을 하기 전, 반드시 ***cygterm*** branch의 변경 사항을 확인해야 합니다.
-
   ```
   [user@host iPuTTY]$ git merge cygterm
   ```
+이 branch는 ***iPuTTY*** 의 ```한글 UI``` 버전을 release 하는데 사용 됩니다.
