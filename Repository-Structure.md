@@ -1,3 +1,25 @@
+# The base of iPuTTY repository
+
+현재의 repository는 putty 0.68 을 base로 하여, iputty 0.63의 기능을 이전하였습니다.
+
+과거의 repository는 다음에서 확인할 수 있습니다.
+
+### 1. Bitbucket
+
+ * 20012 ~ 2016년 까지 운영
+ * https://bitbucket.org/daybreaker/iputty
+ * iPuTTY 0.62 ~ 0.63 까지 release
+ * mirror repository : https://github.com/iPuTTY/iPuTTY-Bitbuck
+
+### 2. KLDP.net
+
+ * 20003 ~ 2012년 까지 운영
+ * http://kldp.net/projects/iputty/
+ * iPuTTY 0.62 ~ 0.63 까지 release
+ * mirror repository : https://github.com/iPuTTY/iPuTTY-KLDP.net
+
+# Repository Structure of iPuTTY
+
 ***iPuTTY*** 의 repository는 4개의 기본 branch를 유지 합니다.
 
 공식 Repository 에는 임의의 branch를 생성하지 않도록 합니다. 각자의 계정에 fork 하여 작업을 한 후에, ```Pull Request``` 를 하도록 합니다.
