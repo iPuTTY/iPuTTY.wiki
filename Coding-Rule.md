@@ -1,4 +1,4 @@
-기본적으로 원할한 upstream merge를 위해서 기존 ***PuTTY*** 의 규칙을 따릅니다.
+기본적으로 원할한 upstream merge를 위해서 기존 ***PuTTY*** 의 규칙을 따릅니다. 소스 파일의 indent를 마음대로 변경하지 마십시오.
 
 ## VIM
 
