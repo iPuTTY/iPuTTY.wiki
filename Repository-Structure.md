@@ -1,0 +1,74 @@
+***iPuTTY*** 의 repository는 4개의 기본 branch를 유지 합니다.
+
+공식 Repository 에는 임의의 branch를 생성하지 않도록 합니다. 각자의 계정에 fork 하여 작업을 한 후에, ```Pull Request``` 를 하도록 합니다.
+
+## 1. upstream-release branch
+
+***PuTTY*** 원본 branch 입니다. ***iPuTTY*** 에 ***PuTTY*** 의 upstream을 merge 하기 위하여 유지 합니다.
+
+***upstream-release*** 는 ***PuTTY*** repository의 버전별 ***tag*** 를 merge 하여 유지 합니다.
+
+ * ***Repository*** 초기화
+    ```
+    [user@host proj]$ mkdir iPuTTY
+    [user@host proj]$ cd iPuTTY
+    [user@host iPuTTY]$ git init
+    [user@host iPuTTY]$ git remote add upstream https://git.tartarus.org/simon/putty.git
+    [user@host iPuTTY]$ git fetch upstream
+    [user@host iPuTTY]$ git checkout 0.68 -b master
+    [user@host iPuTTY]$ git branch upstream-release
+    [user@host iPuTTY]$ git tag -a u0.68i
+    [user@host iPuTTY]$ git checkout master
+    [user@host iPuTTY]$ git remote add origin git@github.com:iPuTTY/iPuTTY.git
+    [user@host iPuTTY]$ git push -u origin master
+    [user@host iPuTTY]$ git checkout upstream-release
+    [user@host iPuTTY]$ git push -u origin upstream-release
+    [user@host iPuTTY]$ git push -u origin u0.68i
+    ```
+ * ***upstream-release*** 업데이트  
+   upstream release는 ***PuTTY*** repository의 버전별 ***tag*** 를 이용합니다. ***PuTTY*** 의 master branch를 merge 하지 않아야 합니다.
+    ```
+    [user@host iPuTTY]$ git remote -v
+    origin  git@github.com:iPuTTY/iPuTTY.git (fetch)
+    origin  git@github.com:iPuTTY/iPuTTY.git (push)
+    upstream        https://git.tartarus.org/simon/putty.git (fetch)
+    upstream        https://git.tartarus.org/simon/putty.git (push)
+    [user@host iPuTTY]$ git fetch upstream
+    [user@host iPuTTY]$ git checkout upstream-release
+    [user@host iPuTTY]$ git merge 0.69
+    [user@host iPuTTY]$ git tag -a u0.69i
+    [user@host iPuTTY]$ git push -u origin upstream-release
+    [user@host iPuTTY]$ git push origin u0.69i
+    [user@host iPuTTY]$ git checkout master
+    [user@host iPuTTY]$ git merge upstream-release
+    ```
+
+## 2. master branch
+
+***Cygterm*** backend 기능과 ```한글 UI``` 가 적용되지 않은 original ***iPuTTY*** 의 코드를 유지 합니다.
+
+모든 개발은 ***master*** branch에서 한 후에, ***cygterm*** branch > ***localization*** branch 순으로 merge를 하도록 합니다. ***master*** branch를 ***localization*** branch에서 직접 merge 하지 마십시오.
+
+## 3. cygterm branch
+
+***Cygterm*** backend가 적용된 branch 입니다. ***Cygterm*** 과 관련된 개발만 이 branch에서 적용 됩니다.
+
+***iPuTTY*** 의 ```영문 UI``` 버전은 ***cygterm*** branch를 빌드한 것입니다.
+
+***cygterm*** branch에서 작업을 하기 전, 반드시 ***dev*** branch의 변경 사항을 확인해야 합니다.
+
+  ```
+  [user@host iPuTTY]$ git merge dev
+  ```
+
+## 4. localization branch
+
+***cygterm*** branch의 localization branch 입니다. 한글 번역 관련 개발만 이 branch에서 적용 됩니다.
+
+***iPuTTY*** 의 ```한글 UI``` 버전은 ***master*** branch를 빌드한 것입니다.
+
+***master*** branch에서 작업을 하기 전, 반드시 ***cygterm*** branch의 변경 사항을 확인해야 합니다.
+
+  ```
+  [user@host iPuTTY]$ git merge cygterm
+  ```
