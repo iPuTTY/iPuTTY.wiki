@@ -28,6 +28,7 @@ iPuTTY Hall of Frame
 
  * ***박원규*** : windows 98 한글 IME 충돌 패치
  * ***이상훈*** : 한글 IME 충돌 패치
+ * ***김동민*** : 한글 입력 모드에서 Esc 눌렀을 경우 영문 입력 모드로 자동 전환 되는 기능 패치
  * ***KLDP.net*** iPuTTY 개발자
    * Arcy J. Kong
    * 김창호
