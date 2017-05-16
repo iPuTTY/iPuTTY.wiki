@@ -74,7 +74,7 @@
 ## 3. cygterm branch
 
 ***Cygterm*** backend가 적용된 branch 입니다. ***Cygterm*** 과 관련된 개발만 이 branch에서 적용 됩니다.
-***cygterm*** branch에서 작업을 하기 전, 반드시 ***dev*** branch의 변경 사항을 확인해야 합니다.
+***cygterm*** branch에서 작업을 하기 전, 반드시 ***master*** branch의 변경 사항을 확인해야 합니다.
   ```
   [user@host iPuTTY]$ git merge master
   ```
@@ -85,7 +85,7 @@
 ## 4. localization branch
 
 ***cygterm*** branch의 localization branch 입니다. 한글 번역 관련 개발만 이 branch에서 적용 됩니다.
-***master*** branch에서 작업을 하기 전, 반드시 ***cygterm*** branch의 변경 사항을 확인해야 합니다.
+***localization*** branch에서 작업을 하기 전, 반드시 ***cygterm*** branch의 변경 사항을 확인해야 합니다.
   ```
   [user@host iPuTTY]$ git merge cygterm
   ```
