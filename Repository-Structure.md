@@ -15,7 +15,7 @@
 
  * 20003 ~ 2012년 까지 운영
  * http://kldp.net/projects/iputty/
- * iPuTTY 0.62 ~ 0.63 까지 release
+ * iPuTTY 0.53b.h3 ~ 0.60h 까지 release
  * mirror repository : https://github.com/iPuTTY/iPuTTY-KLDP.net
 
 # Repository Structure of iPuTTY
