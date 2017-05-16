@@ -31,11 +31,13 @@ iPuTTY
  * ***Version-aware default fonts on Windows***  
     Vista 및 Windwos 7 이후 버전에서는 Consolas 가 기본 폰트이며, XP 에서는 Courier New 가 기본 폰트 입니다. 유니코드 폰트는 Naver [```D2Coding```](https://github.com/naver/d2codingfont)이 기본 폰트 입니다.<br><br>
  * 이제 명시적으로 설정을 하지 않으면, ***UTF-8 이 기본 문자셋*** 입니다. 최근 대부분의 리눅스 배포본이 ***UTF-8*** 을 기본값으로 사용하기 때문에 매우 편리할 것입니다.<br><br>
- * ***psftp*** 와 ***pscp*** 에서 ***UTF-8*** 을 지원 합니다. ***psftp*** 는 ***UTF-8*** 환경이 기본 입니다.
+ * ***psftp***([#2](https://github.com/Joungkyun/iputty/issues/2)) 와 ***pscp***([#11](https://github.com/Joungkyun/iputty/issues/11)) 에서 ***UTF-8*** 을 지원 합니다. ***psftp*** 는 ***UTF-8*** 환경이 기본 입니다.
    ```
    shell> psftp -u username -utf8 off connect_host
    shell> pscp -r -utf8 on user@host.com:./z한/ ./
    ```
+ * 한글 입력 모드에서 escape 키 눌렀을 경우 영문키보드 상태로 전환시킬 수 있습니다. (like hanterm) ([#12](https://github.com/Joungkyun/iputty/issues/12))<br><br>
+
 
 ### 2. 부가 기능
  * ***반투명창 지원***
@@ -47,7 +49,7 @@ iPuTTY
    * ```Ctrl+Tab``` 을 이용하여 ***iPuTTY*** 창간에 전환을 할 수 있습니다.<br><br>
  * ***Italics font support***  
     xterm-256color 터미널에서 이 기능을 사용하려면, 김준기님의 [terminfo 생성기](https://bitbucket.org/daybreaker/snippets/src/tip/home-config/gen-italics-terminfo.sh?at=default)와 관련된 vimrc, bashrc, tmux.conf 등의 설정 파일을 살펴 보십시오.<br><br>
- * ***Skip Hostkey checking***  
+ * ***Skip Hostkey checking***([#10](https://github.com/Joungkyun/iputty/issues/10))  
     openssh의 StrictHostKeyChecking 옵션 처럼 Hostkey 체크 여부를 설정할 수 있습니다.<br>
     ***설정***: 카테고리 > 연결 > SSH > 호스트키 > 서버 호스트키 검사<br><br>
  * ***Cygterm*** backend - ***Cygwin Terminal*** 지원
@@ -56,8 +58,8 @@ iPuTTY
    * 64bit cygwin을 사용하는 경우, 설정의 ***Connection*** > ***Cygterm*** 에서 ***Use Cygwin64*** 를 선택 합니다.
    * 다음 ***Connection type*** 을 ***Cygterm*** 으로 선택한 후에, ***Host*** 를 ```-``` (마이너스)로 지정을 한 후에 연결을 합니다.<br><br>
  * ***PuTTYTray*** 기능 지원  
-   창 최소화 시에, tray icon 지원
-
+   창 최소화 시에, tray icon 지원<br><br>
+ * ***Psftp*** 의 ***ls*** 명령으로 개별 ```file``` 목록을 볼 수 없는 버그를 수정했습니다. ([#1](https://github.com/iPuTTY/iPuTTY/issues/1))
 
 ## iPuTTY 배포
 
