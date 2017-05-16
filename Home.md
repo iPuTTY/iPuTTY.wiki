@@ -29,7 +29,9 @@ iPuTTY
  * ***Separate ANSI/Unicode fonts***  
     한글 음절을 포함한 유니코드 문자 표시를 위하여 동일한 터미널에서 영문폰트와 한글 폰트를 동시에 사용할 수 있습니다.<br><br>
  * ***Version-aware default fonts on Windows***  
-    Vista 및 Windwos 7 이후 버전에서는 Consolas 가 기본 폰트이며, XP 에서는 Courier New 가 기본 폰트 입니다. 유니코드 폰트는 Naver [```D2Coding```](https://github.com/naver/d2codingfont)이 기본 폰트 입니다.<br><br>
+    * **Vista** 및 **Windwos 7** 이후 버전에서는 ```Consolas``` 가 기본 폰트
+    * **XP** 에서는 ```Courier New``` 가 기본 폰트
+    * 유니코드 폰트는 Naver [```D2Coding```](https://github.com/naver/d2codingfont)이 기본 폰트([#16](https://github.com/iPuTTY/iPuTTY/issues/16)). ```D2Coding```이 설치 되어 있지 않을 경우 ```굴림체```가 사용 됩니다.<br><br>
  * 이제 명시적으로 설정을 하지 않으면, ***UTF-8 이 기본 문자셋*** 입니다. 최근 대부분의 리눅스 배포본이 ***UTF-8*** 을 기본값으로 사용하기 때문에 매우 편리할 것입니다.<br><br>
  * ***psftp***([#2](https://github.com/Joungkyun/iputty/issues/2)) 와 ***pscp***([#11](https://github.com/Joungkyun/iputty/issues/11)) 에서 ***UTF-8*** 을 지원 합니다. ***psftp*** 는 ***UTF-8*** 환경이 기본 입니다.
    ```
