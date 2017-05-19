@@ -74,7 +74,12 @@
 이 branch는 ***iPuTTY*** 의 ```영문 UI``` 버전을 release 하는데 사용 됩니다.
 
 
-## 3. localization branch
+## 3. cygterm branch
+
+***Cygterm*** 기능을 가지고 있던 barnch로 `c0.69i` tag  이후로, ***master*** branch와 병합이 되어 제거 되었습니다. 원래 cygterm 패치 유지와  영문 UI 버전을 릴리즈 하던 용도로 사용이 되었습니다.
+
+
+## 4. localization branch
 
 ***master*** branch의 localization branch 입니다. 한글 번역 관련 개발만 이 branch에서 적용 됩니다.
 ***localization*** branch에서 작업을 하기 전, 반드시 ***master*** branch의 변경 사항을 확인해야 합니다.
