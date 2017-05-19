@@ -13,13 +13,19 @@
 모든 프로그램을 빌드하기 위해서는 다음의 명령을 이용 합니다.
 
 ```basb
-[user@host iPuTTY]$ make -C unix/Makefile.gtk
+[user@host iPuTTY]$ make -C unix -f Makefile.gtk
 ```
 
 gtk 와 상관이 없는 command line command 만 빌드 하려면 다음과 같이 하십시오.
 
 ```bash
-[root@host iPuTTY]$ make -c unix/Makefile.ux
+[root@host iPuTTY]$ make -c unix -f Makefile.ux
+```
+
+Unix 코드는 iconv library를 필요로 합니다. ***glibc*** 에서 기본으로 지원을 하는 Linux 외의 다른 OS(`OS X` 또는 `Cygwin`, `FreeBSD` 등)의 경우에는 ***iconv*** library를 link 해 주어야 합니다.
+
+```bash
+[root@host iPuTTY]$ LDFLAGS="-liconv" make -c unix -f Makefile.gtk
 ```
 
 만약, ***localization*** branch를 빌드 할 경우, UTF-8 locale을 사용한다면 ```config.c, sercfg.c, pscp.c, psftp.c``` 4개의 파일의 문자셋을 ```utf-8``` 로 변경해야 합니다.
