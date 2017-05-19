@@ -10,6 +10,12 @@
 
 ## 2. Unix / Mac / Cygwin
 
+먼저, Makefile을 생성하기 위해 소스 top 디렉토리에서 ```mkfiles.pl``` 을 실행 합니다.
+
+```bash
+[root@host iPuTTY]$ ./mkfiles.pl
+```
+
 모든 프로그램을 빌드하기 위해서는 다음의 명령을 이용 합니다.
 
 ```basb
