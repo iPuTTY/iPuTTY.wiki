@@ -10,6 +10,7 @@ iPuTTY
 
  * ***iPuTTY*** 의 주 타겟 플랫폼은 ***Microsoft Vista*** 이상 버전 입니다.  
    기존 한글 ***iPuTTY*** 의 경우 ***Windows 98*** 환경에서도 돌아가게 만드는 workaround를 적용하기도 했었지만, 이제는 원본 ***PuTTY*** 와 동일하게 OS 지원하며 최신 윈도 환경을 가정하고 릴리즈 됩니다.
+ * ```Linux``` 또는 ```Mac``` 은 아직 지원 계획이 없으나, 지원을 한다면 ***CLI*** 도구인 `plink`, `pscp`, `psftp` 등은 openssh package의 도구들로 사용이 가능하므로 배포하지 않을 계획 입니다.
  * ```한글 UI 제공``` - 모든 프로그램에서 한글 UI를 지원 합니다.
  * 한글 입출력
  * 32bit/64bit binary 배포
