@@ -1,7 +1,7 @@
 iPuTTY Hall of Frame
 ===
 
-## 이전 Project site
+## Museum (이전 Project site)
 
  * ***KLDP.net*** : http://kldp.net/iputty/
  * ***Bitbuck.org*** : https://bitbucket.org/daybreaker/iputty
