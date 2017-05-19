@@ -71,22 +71,14 @@
 
 모든 개발은 ***master*** branch에서 한 후에, ***cygterm*** branch > ***localization*** branch 순으로 merge를 하도록 합니다. ***master*** branch를 ***localization*** branch에서 직접 merge 하지 마십시오.
 
-## 3. cygterm branch
-
-***Cygterm*** backend가 적용된 branch 입니다. ***Cygterm*** 과 관련된 개발만 이 branch에서 적용 됩니다.
-***cygterm*** branch에서 작업을 하기 전, 반드시 ***master*** branch의 변경 사항을 확인해야 합니다.
-  ```
-  [user@host iPuTTY]$ git merge master
-  ```
-
 이 branch는 ***iPuTTY*** 의 ```영문 UI``` 버전을 release 하는데 사용 됩니다.
 
 
-## 4. localization branch
+## 3. localization branch
 
-***cygterm*** branch의 localization branch 입니다. 한글 번역 관련 개발만 이 branch에서 적용 됩니다.
-***localization*** branch에서 작업을 하기 전, 반드시 ***cygterm*** branch의 변경 사항을 확인해야 합니다.
+***master*** branch의 localization branch 입니다. 한글 번역 관련 개발만 이 branch에서 적용 됩니다.
+***localization*** branch에서 작업을 하기 전, 반드시 ***master*** branch의 변경 사항을 확인해야 합니다.
   ```
-  [user@host iPuTTY]$ git merge cygterm
+  [user@host iPuTTY]$ git merge master
   ```
 이 branch는 ***iPuTTY*** 의 ```한글 UI``` 버전을 release 하는데 사용 됩니다.
