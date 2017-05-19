@@ -5,6 +5,7 @@ iPuTTY
 
  * ***[[LICENCE]]*** : MIT Licence
  * [[Hall of Fame|Credit]]
+ * [Download](https://github.com/iPuTTY/iPuTTY/releases)
 
 ## 개발 방향
 
