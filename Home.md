@@ -3,7 +3,7 @@ iPuTTY
 
 ***iPuTTY*** 는 ***PuTTY*** 의 한국어 및 한글 환경을 지원하기 위한 project 입니다.
 
-***iPuTTY*** 는 2003년경 장혜식(percky)님이 ***한글 PuTTY*** 라는 이름으로 처음 공개를 하였고, 직후 ***KLDP.net*** 에 ***iPuTTY*** 라는 이름으로 project를 개설하여 현재의 이름으로 칭하게 되었습니다. 이후, 2008년 경 ***dPuTTY*** 를 개발하신 김준기(daybreaker)님이 장혜식님으로 부터 maintainer 권한을 받으시면서 ***dPuTTY*** 에서 제공하던, ```투명창``` 기능과 ```PuTTYTray``` 의 tray icon 기능이 merge가 되었으며, 2017년에 김정균(oops)님이 maintainer를 이어 받으면서 ```Cygwin termina(cygterm)``` 기능과 ```한글 UI``` 를 다시 제공하게 되었습니다.
+***iPuTTY*** 는 2003년경 장혜식(percky)님이 ***한글 PuTTY*** 라는 이름으로 처음 공개를 하였고, 직후 ***KLDP.net*** 에 ***iPuTTY*** 라는 이름으로 project를 개설하여 현재의 이름으로 칭하게 되었습니다. 이후, 2008년 경 ***dPuTTY*** 를 개발하신 김준기(daybreaker)님이 장혜식님으로 부터 maintainer 권한을 받으시면서 ***dPuTTY*** 에서 제공하던, ```투명창``` 기능과 ```PuTTYTray``` 의 tray icon 기능이 merge가 되었으며, 2017년에 김정균(oops)님이 maintainer를 이어 받으면서 ```Cygwin terminal(cygterm)``` 기능과 ```한글 UI``` 를 다시 제공하게 되었습니다.
 
  * ***[[LICENCE]]*** : MIT Licence
  * [[Hall of Fame|Credit]]
