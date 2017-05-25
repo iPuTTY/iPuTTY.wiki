@@ -6,7 +6,7 @@
 
 ### 1. Bitbucket
 
- * 20012 ~ 2016년 까지 운영
+ * 2012 ~ 2016년 까지 운영
  * https://bitbucket.org/daybreaker/iputty
  * iPuTTY 0.62 ~ 0.63 까지 release
  * mirror repository : https://github.com/iPuTTY/iPuTTY-Bitbuck
