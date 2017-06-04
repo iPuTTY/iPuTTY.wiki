@@ -27,7 +27,8 @@ iPuTTY
 
 ### 1. 한글 입출력 지원
  * ***On-the-spot IME support***  
-    한글 음절의 구성을 커서에서 직접 구성 합니다. 단말기 외부에 무작위로 배치되는 IME 구성을 위한 못생긴(?) 회색 상자가 나타나지 않습니다.<br><br>
+    한글 음절의 구성을 커서에서 직접 구성 합니다. 단말기 외부에 무작위로 배치되는 IME 구성을 위한 못생긴(?) 회색 상자가 나타나지 않습니다.<br>
+    이 기능은 Windows Vista 부터는 IME에서 자체적으로 지원하기 때문에 original ***PuTTY*** 도 Vista 부터는 지원이 됩니다.<br><br>
  * ***CP949/UTF-8 quick switching menu***  
     기본으로 ***UTF-8*** 인코딩을 사용합니다. ***CP949***(또는 ***EUC-KR***)을 사용하는 서버를 위하여 빠른 전환을 위한 메뉴를 지원 합니다.<br><br>
  * ***Separate ANSI/Unicode fonts***  
