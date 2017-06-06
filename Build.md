@@ -6,6 +6,7 @@
 
 2. ```mkfiles.pl``` 을 실행하면, ***windows*** 디렉토리에, VS2012, VS2015, VS2017 이라는 VS project 디렉토리가 생성이 됩니다. 이 프로젝트를 이용하여 빌드할 수 있습니다.
 
+3. Visual Studio 에서 HPuTTY\windows\{VS2012,VS2015,VS2017}\putty.sln 프로젝트를 로드 합니다.
 
 
 ## 2. Unix / Mac / Cygwin
