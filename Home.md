@@ -65,7 +65,7 @@ iPuTTY
    * 32bit cygwin 은 ```cthelper.exe```를, 64bit cygwin은 ```cthelper64.exe```를 ***cygwin*** 의 ```/bin``` 디렉토리에 저장 합니다.
    * 64bit cygwin을 사용하는 경우, 설정의 ***Connection*** > ***Cygterm*** 에서 ***Use Cygwin64*** 를 선택 합니다.
    * 다음 ***Connection type*** 을 ***Cygterm*** 으로 선택한 후에, ***Host*** 를 ```-``` (마이너스)로 지정을 한 후에 연결을 합니다.<br><br>
- * ***PuTTYTray*** 기능 지원  
+ * ***Tray icon*** 기능 지원  
    창 최소화 시에, tray icon 지원<br><br>
  * ***Psftp*** 의 ***ls*** 명령으로 개별 ```file``` 목록을 볼 수 없는 버그를 수정했습니다. ([#1](https://github.com/iPuTTY/iPuTTY/issues/1))
 
