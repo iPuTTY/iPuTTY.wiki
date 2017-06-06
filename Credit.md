@@ -34,3 +34,25 @@ iPuTTY Hall of Frame
    * 김창호
    * Stania Hwang
    * 윤홍기
+
+## Other projects
+
+### PuTTYCyg
+
+ * Site: https://code.google.com/archive/p/puttycyg/
+ * Functions:
+   * cygwin backend
+
+### KiTTY
+
+ * Site: http://kitty.9bis.net/
+ * Functions:
+   * [Automatic password](http://www.9bis.net/kitty/?page=Automatic%20password&zone=en)
+
+### PuTTYTray
+
+ * Site: https://puttytray.goeswhere.com/
+ * Functions:
+   * Minimizing to the system tray (on CTRL + minimize, always or directly on startup)
+   * ```PuTTY``` and ```PuTTY agent``` new icon
+   * URL hyperlinking
