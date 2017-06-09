@@ -67,10 +67,11 @@ iPuTTY
    * 다음 ***Connection type*** 을 ***Cygterm*** 으로 선택한 후에, ***Host*** 를 ```-``` (마이너스)로 지정을 한 후에 연결을 합니다.<br><br>
  * ***Tray icon*** 기능 지원  
    창 최소화 시에, tray icon 지원<br><br>
- * ***Psftp*** 의 ***ls*** 명령으로 개별 ```file``` 목록을 볼 수 없는 버그를 수정했습니다. ([#1](https://github.com/iPuTTY/iPuTTY/issues/1))
+ * ***Psftp*** 의 ***ls*** 명령으로 개별 ```file``` 목록을 볼 수 없는 버그를 수정했습니다. ([#1](https://github.com/iPuTTY/iPuTTY/issues/1))<br><br>
  * 세션 별로 암호 저장
    * ```카테고리``` > ```연결``` > ```데이터``` 에서 ```자동 로그인 암호``` 설정으로 로그인 암호를 저장할 수 있습니다. 단, 복호화 코드가 공개가 되어 있기 때문에, 될 수 있으면 공용 PC에서는 ***사용하지 말 것*** 을 권고 합니다.
    * https://github.com/iPuTTY/iPuTTY/pull/24 참조
+   * 0.96.1 이후 버전
 
 ## iPuTTY 배포
 
