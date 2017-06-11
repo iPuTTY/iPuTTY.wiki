@@ -56,3 +56,9 @@ iPuTTY Hall of Frame
    * Minimizing to the system tray (on CTRL + minimize, always or directly on startup)
    * ```PuTTY``` and ```PuTTY agent``` new icon
    * URL hyperlinking
+
+### LePuTTY
+
+ * Site: http://leputty.sourceforge.net/
+ * Functions:
+   * ```ZMODEM```
