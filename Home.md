@@ -71,7 +71,11 @@ iPuTTY
  * 세션 별로 암호 저장
    * ```카테고리``` > ```연결``` > ```데이터``` 에서 ```자동 로그인 암호``` 설정으로 로그인 암호를 저장할 수 있습니다. 단, 복호화 코드가 공개가 되어 있기 때문에, 될 수 있으면 공용 PC에서는 ***사용하지 말 것*** 을 권고 합니다.
    * https://github.com/iPuTTY/iPuTTY/pull/24 참조
-   * 0.96.1 이후 버전
+   * 0.96.1 이후 버전<br><br>
+ * ***ZMODEM*** 기능 지원
+   * LePuTTY 의 ZMODEM 기능 porting
+   * https://github.com/iPuTTY/iPuTTY/pull/25 참조
+   * 0.96.1 이후 버전<br><br>
 
 ## iPuTTY 배포
 
