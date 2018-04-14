@@ -53,6 +53,16 @@ iPuTTY
      ***설정:*** 카테고리 > 창 > 창 투명도 옵션 
    * 투명도를 빠르게 변경하려면 ```Alt+[```, ```Alt+]```(거의 투명, 반투명, 불투명)을 이용할 수 있습니다 - 2개 이상의 모니터를 사용하지 않는다면, 이 투명도 설정을 이용하여 웹페이지 및 문서를 볼 수 있습니다.
    * 투명도를 미세하게 조정하려면 ```Alt+Shift+[```, ```Alt+Shift+]``` 를 이용하십시오.<br><br>
+ * ***Session을 파일로 저장***
+   * ___Session___ 을 ___registry___ 대신 파일로 저장할 수 있습니다.
+   * ___putty.exe___ 파일이 있는 디렉토리의 sessions 디렉토리에 저장이 됩니다.
+   * command line 에서는 다음의 옵션을 사용할 수 있습니다.
+     ```
+     putty.exe -load file:SESSION_NAME
+     putty.exe -file SESSION_NAME
+     putty.exe -loadfile SESSION_NAME
+     putty.exe -file SESSION_NAME
+     ```
  * ***New keyboard shortcuts***
    * ```Ctrl+Tab``` 을 이용하여 ***iPuTTY*** 창간에 전환을 할 수 있습니다.<br><br>
  * ***Italics font support***  
