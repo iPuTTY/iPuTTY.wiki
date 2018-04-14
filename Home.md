@@ -39,12 +39,12 @@ iPuTTY
     * 유니코드 폰트는 Naver [```D2Coding```](https://github.com/naver/d2codingfont)이 기본 폰트([#16](https://github.com/iPuTTY/iPuTTY/issues/16)). ```D2Coding```이 설치 되어 있지 않을 경우 ```굴림체```가 사용 됩니다.
     * 유니코드 모드(```UTF-8```)가 아닐 경우, ```CP949``` 또는 ```EUC-KR``` 환경을 사용할 경우에는 기본 폰트를 한글 폰트로 지정을 해야 합니다. 영문 폰트만 사용을 할 경우에는 한글 입출력이 되지 않습니다. 한글 폰트라 함은, 폰트 설정에서 ***스크립트*** 값에 ***한글*** 이 있어야 합니다. ([#15](https://github.com/iPuTTY/iPuTTY/issues/15) 참조)<br><br>
  * 이제 명시적으로 설정을 하지 않으면, ***UTF-8 이 기본 문자셋*** 입니다. 최근 대부분의 리눅스 배포본이 ***UTF-8*** 을 기본값으로 사용하기 때문에 매우 편리할 것입니다.<br><br>
- * ***psftp***([#2](https://github.com/Joungkyun/iputty/issues/2)) 와 ***pscp***([#11](https://github.com/Joungkyun/iputty/issues/11)) 에서 ***UTF-8*** 을 지원 합니다. ***psftp*** 는 ***UTF-8*** 환경이 기본 입니다.
+ * ***psftp***([#2](https://github.com/iputty/iputty/issues/2)) 와 ***pscp***([#11](https://github.com/iputty/iputty/issues/11)) 에서 ***UTF-8*** 을 지원 합니다. ***psftp*** 는 ***UTF-8*** 환경이 기본 입니다.
    ```
    shell> psftp -u username -utf8 off connect_host
    shell> pscp -r -utf8 on user@host.com:./z한/ ./
    ```
- * 한글 입력 모드에서 escape 키 눌렀을 경우 영문키보드 상태로 전환시킬 수 있습니다. (like hanterm) ([#12](https://github.com/Joungkyun/iputty/issues/12))<br><br>
+ * 한글 입력 모드에서 escape 키 눌렀을 경우 영문키보드 상태로 전환시킬 수 있습니다. (like hanterm) ([#12](https://github.com/iputty/iputty/issues/12))<br><br>
 
 
 ### 2. 부가 기능
@@ -67,7 +67,7 @@ iPuTTY
    * ```Ctrl+Tab``` 을 이용하여 ***iPuTTY*** 창간에 전환을 할 수 있습니다.<br><br>
  * ***Italics font support***  
     xterm-256color 터미널에서 이 기능을 사용하려면, 김준기님의 [terminfo 생성기](https://bitbucket.org/daybreaker/snippets/src/tip/home-config/gen-italics-terminfo.sh?at=default)와 관련된 vimrc, bashrc, tmux.conf 등의 설정 파일을 살펴 보십시오.<br><br>
- * ***Skip Hostkey checking***([#10](https://github.com/Joungkyun/iputty/issues/10))  
+ * ***Skip Hostkey checking***([#10](https://github.com/iputty/iputty/issues/10))  
     openssh의 StrictHostKeyChecking 옵션 처럼 Hostkey 체크 여부를 설정할 수 있습니다.<br>
     ***설정***: 카테고리 > 연결 > SSH > 호스트키 > 서버 호스트키 검사<br><br>
  * ***Cygterm*** backend - ***Cygwin Terminal*** 지원
