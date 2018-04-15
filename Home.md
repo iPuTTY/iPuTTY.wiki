@@ -56,7 +56,7 @@ iPuTTY
  * ***Session을 파일로 저장***
    * ___Session___ 을 ___registry___ 대신 파일로 저장할 수 있습니다.
    * ___putty.exe___ 파일이 있는 디렉토리의 sessions 디렉토리에 저장이 됩니다.
-   * command line 에서는 다음의 옵션을 사용할 수 있습니다. ([9c935c4](https://github.com/iPuTTY/iPuTTY/commit/9c935c4) 또는 0.71.1 또는 0.71 부터 지원)
+   * command line 에서는 다음의 옵션을 사용할 수 있습니다. ([9c935c4](https://github.com/iPuTTY/iPuTTY/commit/9c935c4) 또는 0.70.1 또는 0.71 부터 지원)
      ```
      putty.exe -load file:SESSION_NAME
      putty.exe -file SESSION_NAME
