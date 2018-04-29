@@ -20,7 +20,6 @@ iPuTTY Hall of Frame
  * 김준기(daybreaker/achimnol) : 2008 ~ 2016
    * dPuTTY 개발
  * 김정균(oops) : 2017 ~
-   * iPuTTY + Cygterm 개발
 
 ## Contributors
 
