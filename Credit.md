@@ -62,3 +62,9 @@ iPuTTY Hall of Frame
  * Site: http://leputty.sourceforge.net/
  * Functions:
    * ```ZMODEM```
+
+### HPuTTY
+
+ * Site: https://github.com/teamnop/HPuTTY
+ * Functions:
+   * ```NFC Normalize``` (https://github.com/teamnop/HPuTTY/pull/17)
