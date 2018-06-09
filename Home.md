@@ -83,11 +83,15 @@ iPuTTY
    * https://github.com/iPuTTY/iPuTTY/pull/24 참조
    * 0.96.1 이후 버전<br><br>
  * ***ZMODEM*** 기능 지원
+   * 0.96.1 이후 버전
    * LePuTTY 의 ZMODEM 기능 porting
-   * [#25 fixed #18 zmodem 지원 from LePuTTY](https://github.com/iPuTTY/iPuTTY/pull/25) 참조
-   * 0.96.1 이후 버전<br>
-   * F11 (ZMODEM recieve), F12 (ZMODEM send) 단축키 지원 / 0.70.1 이후 버전<br>
-   * DRAG and DROP 으로 ZMODEM send 지원 / 0.70.2 이후 버전 ([#41 support Drag and drop ZMODEM sending](https://github.com/iputty/iputty/issues/41))<br><br>
+   * Connect server와 client 모두 szrz 패키지가 설치 되어 있어야 함. 아래 ULR 참조
+     * [#25 fixed #18 zmodem 지원 from LePuTTY](https://github.com/iPuTTY/iPuTTY/pull/25) 참조
+   * F11 (ZMODEM recieve), F12 (ZMODEM send) 단축키 지원
+     * 0.70.1 이후 버전<br>
+   * DRAG and DROP 으로 ZMODEM send 지원
+     * 0.70.2 이후 버전
+     * [#41 support Drag and drop ZMODEM sending](https://github.com/iputty/iputty/issues/41)<br><br>
 
 ## iPuTTY 배포
 
