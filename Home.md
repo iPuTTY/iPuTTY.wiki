@@ -3,7 +3,7 @@ iPuTTY
 
 ***iPuTTY*** 는 ***PuTTY*** 의 한국어 및 한글 환경을 지원하기 위한 project 입니다.
 
-***iPuTTY*** 는 2003년경 장혜식(percky)님이 ***한글 PuTTY*** 라는 이름으로 처음 공개를 하였고, 직후 ***KLDP.net*** 에 ***iPuTTY*** 라는 이름으로 project를 개설하여 현재의 이름으로 칭하게 되었습니다. 이후, 2008년 경 ***dPuTTY*** 를 개발하신 김준기(daybreaker)님이 장혜식님으로 부터 maintainer 권한을 받으시면서 ***dPuTTY*** 에서 제공하던, ```투명창``` 기능과 ```PuTTYTray``` 의 tray icon 기능이 merge가 되었으며, 2017년에 김정균(oops)님이 maintainer를 이어 받으면서 ```Cygwin terminal(cygterm)``` 기능과 ```한글 UI``` 를 다시 제공하게 되었습니다.
+***iPuTTY*** 는 2003년경 장혜식(percky)님이 ***한글 PuTTY*** 라는 이름으로 처음 공개를 하였고, 직후 ***KLDP.net*** 에 ***iPuTTY*** 라는 이름으로 project를 개설하여 현재의 이름으로 칭하게 되었습니다. 이후, 2008년 경 ***dPuTTY*** 를 개발하신 김준기(daybreaker)님이 장혜식님으로 부터 maintainer 권한을 받으시면서 ***dPuTTY*** 에서 제공하던, ```투명창``` 기능과 ```PuTTYTray``` 의 tray icon 기능이 merge가 되었으며, 2017년에 김정균(oops)님이 maintainer를 이어 받으면서 ```Cygwin terminal(cygterm)``` 기능과 ```ZMODEM``` 기능 그리고, ```한글 UI``` 를 다시 제공하게 되었습니다.
 
  * ***[[LICENCE]]*** : MIT Licence
  * [[Hall of Fame|Credit]]
@@ -39,7 +39,7 @@ iPuTTY
     * 유니코드 폰트는 Naver [```D2Coding```](https://github.com/naver/d2codingfont)이 기본 폰트([#16](https://github.com/iPuTTY/iPuTTY/issues/16)). ```D2Coding```이 설치 되어 있지 않을 경우 ```굴림체```가 사용 됩니다.
     * 유니코드 모드(```UTF-8```)가 아닐 경우, ```CP949``` 또는 ```EUC-KR``` 환경을 사용할 경우에는 기본 폰트를 한글 폰트로 지정을 해야 합니다. 영문 폰트만 사용을 할 경우에는 한글 입출력이 되지 않습니다. 한글 폰트라 함은, 폰트 설정에서 ***스크립트*** 값에 ***한글*** 이 있어야 합니다. ([#15](https://github.com/iPuTTY/iPuTTY/issues/15) 참조)<br><br>
  * 이제 명시적으로 설정을 하지 않으면, ***UTF-8 이 기본 문자셋*** 입니다. 최근 대부분의 리눅스 배포본이 ***UTF-8*** 을 기본값으로 사용하기 때문에 매우 편리할 것입니다.<br><br>
- * ***psftp***([#2](https://github.com/iputty/iputty/issues/2)) 와 ***pscp***([#11](https://github.com/iputty/iputty/issues/11)) 에서 ***UTF-8*** 을 지원 합니다. ***psftp*** 는 ***UTF-8*** 환경이 기본 입니다.
+ * ***psftp***([#2](https://github.com/iputty/iputty/issues/2)) 와 ***pscp***([#11](https://github.com/iputty/iputty/issues/11)) 에서 ***UTF-8*** 을 지원 합니다. ***psftp*** 와 ***psscp*** 는 ***UTF-8*** 환경이 기본 입니다.
    ```
    shell> psftp -u username -utf8 off connect_host
    shell> pscp -r -utf8 on user@host.com:./z한/ ./
@@ -84,8 +84,10 @@ iPuTTY
    * 0.96.1 이후 버전<br><br>
  * ***ZMODEM*** 기능 지원
    * LePuTTY 의 ZMODEM 기능 porting
-   * https://github.com/iPuTTY/iPuTTY/pull/25 참조
-   * 0.96.1 이후 버전<br><br>
+   * [#25 fixed #18 zmodem 지원 from LePuTTY](https://github.com/iPuTTY/iPuTTY/pull/25) 참조
+   * 0.96.1 이후 버전<br>
+   * F11 (ZMODEM recieve), F12 (ZMODEM send) 단축키 지원 / 0.70.1 이후 버전<br>
+   * DRAG and DROP 으로 ZMODEM send 지원 / 0.70.2 이후 버전 ([#41 support Drag and drop ZMODEM sending](https://github.com/iputty/iputty/issues/41))<br><br>
 
 ## iPuTTY 배포
 
