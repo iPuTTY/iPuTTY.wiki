@@ -1,7 +1,7 @@
 iPuTTY
 ==
 
-***iPuTTY*** 는 ***PuTTY*** 의 한국어 및 한글 환경을 지원하기 위한 project 입니다.
+***iPuTTY*** 는 ***PuTTY*** 의 한국어 및 한글 환경을 지원하기 위한 시작된 project 입니다. 하지만 현재는 한글 환경은 물론이고, 기존 ***PuTTY*** 에 여러가지 유용한 기능들을 제공하는데 초점을 맞추고 있습니다.
 
 ***iPuTTY*** 는 2003년경 장혜식(percky)님이 ***한글 PuTTY*** 라는 이름으로 처음 공개를 하였고, 직후 ***KLDP.net*** 에 ***iPuTTY*** 라는 이름으로 project를 개설하여 현재의 이름으로 칭하게 되었습니다. 이후, 2008년 경 ***dPuTTY*** 를 개발하신 김준기(daybreaker)님이 장혜식님으로 부터 maintainer 권한을 받으시면서 ***dPuTTY*** 에서 제공하던, ```투명창``` 기능과 ```PuTTYTray``` 의 tray icon 기능이 merge가 되었으며, 2017년에 김정균(oops)님이 maintainer를 이어 받으면서 ```Cygwin terminal(cygterm)``` 기능과 ```ZMODEM``` 기능 그리고, ```한글 UI``` 를 다시 제공하게 되었습니다.
 
@@ -14,7 +14,7 @@ iPuTTY
  * ***iPuTTY*** 의 주 타겟 플랫폼은 ***Microsoft Vista*** 이상 버전 입니다.  
    기존 한글 ***iPuTTY*** 의 경우 ***Windows 98*** 환경에서도 돌아가게 만드는 workaround를 적용하기도 했었지만, 이제는 원본 ***PuTTY*** 와 동일하게 OS 지원하며 최신 윈도 환경을 가정하고 릴리즈 됩니다.
  * ```Linux``` 또는 ```Mac``` 은 아직 지원 계획이 없으나, 지원을 한다면 ***CLI*** 도구인 `plink`, `pscp`, `psftp` 등은 openssh package의 도구들로 사용이 가능하므로 배포하지 않을 계획 입니다.
- * ```한글 UI 제공``` - 모든 프로그램에서 한글 UI를 지원 합니다.
+ * ```한글 UI 제공``` - 모든 프로그램에서 한글 UI를 지원 합니다. 원하지 않는다면 영문 UI 버전을 사용할 수 있습니다.
  * 한글 입출력
  * 32bit/64bit binary 배포
  * 버전 numbering
